@@ -1,10 +1,10 @@
 {
  "airports": {
   "ABQ": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 24,
-    "ground": 48,
+    "ground": 47,
     "food": 24,
     "restroom": 23,
     "shop": 13,
@@ -14,11 +14,11 @@
    "walkNodes": 8102
   },
   "ALB": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 15,
     "food": 14,
-    "ground": 34,
+    "ground": 35,
     "restroom": 3,
     "shop": 5
    },
@@ -26,7 +26,7 @@
    "walkNodes": 854
   },
   "AMA": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "restroom": 2,
     "ground": 22,
@@ -36,38 +36,38 @@
    "walkNodes": 188
   },
   "ATL": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 88,
-    "food": 295,
-    "shop": 120,
+    "ground": 90,
+    "food": 304,
+    "shop": 118,
     "gate": 201,
     "restroom": 33,
-    "lounge": 22,
+    "lounge": 20,
     "landmark": 3
    },
    "overture": true,
    "walkNodes": 2393
   },
   "AUS": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 37,
     "restroom": 17,
     "food": 62,
     "shop": 25,
-    "ground": 44,
+    "ground": 46,
     "lounge": 2
    },
    "overture": true,
    "walkNodes": 2120
   },
   "BHM": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 22,
     "gate": 19,
-    "food": 10,
+    "food": 11,
     "shop": 11,
     "restroom": 10
    },
@@ -75,20 +75,20 @@
    "walkNodes": 82
   },
   "BNA": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 49,
+    "ground": 51,
     "gate": 51,
     "restroom": 16,
     "shop": 41,
     "food": 49,
-    "lounge": 6
+    "lounge": 7
    },
    "overture": true,
    "walkNodes": 813
   },
   "BOI": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "food": 13,
     "shop": 4,
@@ -102,38 +102,38 @@
    "walkNodes": 3370
   },
   "BOS": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 138,
     "restroom": 49,
-    "food": 121,
-    "shop": 91,
+    "food": 117,
+    "shop": 93,
     "gate": 113,
-    "lounge": 21,
+    "lounge": 19,
     "landmark": 3
    },
    "overture": true,
    "walkNodes": 5950
   },
   "BUF": {
-   "generated": "2026-11-02T08:39:30.117Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 46,
     "gate": 24,
     "food": 12,
     "shop": 4,
     "restroom": 4,
-    "lounge": 3
+    "lounge": 4
    },
    "overture": true,
    "walkNodes": 886
   },
   "BWI": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 67,
+    "ground": 69,
     "restroom": 22,
-    "food": 72,
+    "food": 74,
     "shop": 38,
     "gate": 77,
     "lounge": 6
@@ -142,7 +142,7 @@
    "walkNodes": 1914
   },
   "BZN": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "food": 7,
     "gate": 12,
@@ -154,23 +154,23 @@
    "walkNodes": 824
   },
   "CHS": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 18,
     "restroom": 7,
     "food": 19,
     "shop": 12,
-    "ground": 29,
+    "ground": 31,
     "lounge": 1
    },
    "overture": true,
    "walkNodes": 4979
   },
   "CLE": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "food": 38,
-    "shop": 24,
+    "food": 37,
+    "shop": 26,
     "lounge": 4,
     "gate": 49,
     "restroom": 12,
@@ -180,34 +180,34 @@
    "walkNodes": 2417
   },
   "CLT": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 124,
-    "food": 97,
-    "shop": 76,
+    "food": 98,
+    "shop": 75,
     "restroom": 23,
     "lounge": 9,
-    "ground": 58
+    "ground": 59
    },
    "overture": true,
    "walkNodes": 3122
   },
   "CMH": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 33,
+    "ground": 31,
     "shop": 27,
     "landmark": 17,
     "gate": 34,
     "restroom": 7,
     "food": 37,
-    "lounge": 3
+    "lounge": 4
    },
    "overture": true,
-   "walkNodes": 1729
+   "walkNodes": 1399
   },
   "COS": {
-   "generated": "2026-11-09T08:40:55.340Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 12,
     "food": 9,
@@ -220,13 +220,13 @@
    "walkNodes": 3351
   },
   "CVG": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 33,
+    "ground": 34,
     "gate": 47,
-    "food": 40,
+    "food": 41,
     "shop": 29,
-    "lounge": 7,
+    "lounge": 8,
     "restroom": 2,
     "landmark": 1
    },
@@ -234,9 +234,9 @@
    "walkNodes": 2593
   },
   "DAL": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 90,
+    "ground": 92,
     "landmark": 2,
     "gate": 20,
     "food": 31,
@@ -245,44 +245,44 @@
     "lounge": 1
    },
    "overture": true,
-   "walkNodes": 4774
+   "walkNodes": 4747
   },
   "DCA": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 99,
+    "ground": 101,
     "gate": 59,
-    "food": 74,
-    "shop": 37,
+    "food": 75,
+    "shop": 36,
     "restroom": 17,
-    "lounge": 7,
+    "lounge": 8,
     "landmark": 2
    },
    "overture": true,
    "walkNodes": 2320
   },
   "DEN": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 86,
+    "ground": 88,
     "shop": 123,
-    "food": 165,
+    "food": 169,
     "restroom": 45,
     "gate": 176,
-    "lounge": 13,
+    "lounge": 15,
     "landmark": 3
    },
    "overture": true,
    "walkNodes": 2844
   },
   "DTW": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 133,
     "restroom": 37,
     "food": 105,
-    "shop": 66,
-    "ground": 55,
+    "shop": 65,
+    "ground": 57,
     "landmark": 1,
     "lounge": 14
    },
@@ -290,31 +290,31 @@
    "walkNodes": 4116
   },
   "ECP": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "restroom": 4,
-    "ground": 18,
+    "ground": 19,
     "gate": 7,
-    "food": 4,
+    "food": 5,
     "shop": 1
    },
    "overture": true,
    "walkNodes": 405
   },
   "ELP": {
-   "generated": "2026-11-09T08:40:55.340Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 30,
+    "ground": 31,
     "gate": 15,
     "food": 14,
     "shop": 4,
     "lounge": 1
    },
    "overture": true,
-   "walkNodes": 4590
+   "walkNodes": 4598
   },
   "EUG": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 6,
     "ground": 14,
@@ -326,31 +326,31 @@
    "walkNodes": 213
   },
   "FAT": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 13,
     "landmark": 2,
-    "food": 4,
+    "food": 2,
     "shop": 2
    },
    "overture": true,
    "walkNodes": 830
   },
   "FLL": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 92,
+    "ground": 93,
     "gate": 67,
     "restroom": 20,
     "food": 69,
     "shop": 41,
-    "lounge": 5
+    "lounge": 4
    },
    "overture": true,
    "walkNodes": 1087
   },
   "GEG": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 18,
     "restroom": 11,
@@ -363,9 +363,9 @@
    "walkNodes": 431
   },
   "GRR": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 34,
+    "ground": 33,
     "gate": 23,
     "restroom": 5,
     "food": 9,
@@ -376,7 +376,7 @@
    "walkNodes": 689
   },
   "GSP": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "restroom": 1,
     "food": 13,
@@ -389,7 +389,7 @@
    "walkNodes": 232
   },
   "HDN": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "restroom": 10,
     "gate": 6,
@@ -402,24 +402,24 @@
    "walkNodes": 67
   },
   "HNL": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 59,
-    "food": 55,
+    "food": 54,
     "restroom": 38,
-    "shop": 45,
+    "shop": 47,
     "ground": 64,
     "lounge": 15
    },
    "overture": true,
-   "walkNodes": 2842
+   "walkNodes": 2843
   },
   "HOU": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 30,
-    "ground": 46,
-    "food": 24,
+    "ground": 45,
+    "food": 26,
     "shop": 15,
     "restroom": 3,
     "lounge": 2
@@ -428,7 +428,7 @@
    "walkNodes": 1128
   },
   "HRL": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 7,
     "ground": 6,
@@ -438,7 +438,7 @@
    "walkNodes": 86
   },
   "ICT": {
-   "generated": "2026-11-09T08:40:55.340Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 35,
     "gate": 11,
@@ -448,13 +448,13 @@
    "walkNodes": 2313
   },
   "IND": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 38,
+    "ground": 39,
     "gate": 40,
     "landmark": 4,
-    "food": 33,
-    "shop": 28,
+    "food": 34,
+    "shop": 27,
     "restroom": 19,
     "lounge": 2
    },
@@ -462,37 +462,37 @@
    "walkNodes": 825
   },
   "ISP": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 35,
     "gate": 12,
     "restroom": 4,
     "shop": 3,
     "landmark": 1,
-    "food": 14
+    "food": 15
    },
    "overture": true,
    "walkNodes": 1781
   },
   "JAN": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 8,
     "shop": 1,
     "restroom": 3,
     "food": 4,
-    "ground": 15
+    "ground": 16
    },
    "overture": true,
    "walkNodes": 414
   },
   "KOA": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 13,
     "shop": 12,
     "restroom": 5,
-    "ground": 14,
+    "ground": 13,
     "landmark": 2,
     "food": 5,
     "lounge": 1
@@ -501,34 +501,34 @@
    "walkNodes": 646
   },
   "LAS": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 225,
-    "shop": 124,
+    "ground": 232,
+    "shop": 127,
     "gate": 110,
-    "food": 138,
+    "food": 136,
     "restroom": 37,
-    "lounge": 21
+    "lounge": 18
    },
    "overture": true,
-   "walkNodes": 8823
+   "walkNodes": 8792
   },
   "LAX": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 230,
+    "ground": 232,
     "gate": 148,
-    "restroom": 42,
-    "shop": 143,
-    "food": 150,
-    "lounge": 40,
+    "restroom": 43,
+    "shop": 146,
+    "food": 155,
+    "lounge": 37,
     "landmark": 1
    },
    "overture": true,
-   "walkNodes": 5412
+   "walkNodes": 5409
   },
   "LBB": {
-   "generated": "2026-11-09T08:40:55.340Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 9,
     "ground": 12,
@@ -539,22 +539,22 @@
    "walkNodes": 41
   },
   "LGA": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 85,
+    "ground": 87,
     "restroom": 20,
-    "food": 88,
-    "shop": 40,
+    "food": 93,
+    "shop": 39,
     "gate": 80,
-    "lounge": 14
+    "lounge": 13
    },
    "overture": true,
    "walkNodes": 3089
   },
   "LGB": {
-   "generated": "2026-11-09T08:40:55.340Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 64,
+    "ground": 66,
     "restroom": 4,
     "food": 15,
     "shop": 6,
@@ -565,22 +565,22 @@
    "walkNodes": 1287
   },
   "LIT": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "food": 6,
+    "food": 7,
     "gate": 12,
     "restroom": 1,
-    "ground": 19,
-    "shop": 1,
+    "ground": 18,
+    "shop": 2,
     "lounge": 1
    },
    "overture": true,
    "walkNodes": 189
   },
   "MAF": {
-   "generated": "2026-11-09T08:40:55.340Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 14,
+    "ground": 15,
     "gate": 5,
     "food": 1
    },
@@ -588,37 +588,37 @@
    "walkNodes": 105
   },
   "MCI": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 40,
     "shop": 23,
     "restroom": 14,
-    "food": 32,
+    "food": 30,
     "landmark": 2,
-    "ground": 36
+    "ground": 37
    },
    "overture": true,
    "walkNodes": 827
   },
   "MCO": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 114,
-    "food": 90,
-    "ground": 119,
+    "food": 91,
+    "ground": 121,
     "restroom": 20,
-    "shop": 54,
-    "lounge": 14
+    "shop": 58,
+    "lounge": 13
    },
    "overture": true,
    "walkNodes": 4656
   },
   "MEM": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 31,
     "gate": 60,
-    "food": 15,
+    "food": 14,
     "shop": 10,
     "lounge": 1
    },
@@ -626,34 +626,35 @@
    "walkNodes": 693
   },
   "MHT": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "food": 15,
     "ground": 25,
     "shop": 8,
     "gate": 14,
-    "restroom": 7
+    "restroom": 7,
+    "lounge": 1
    },
    "overture": true,
    "walkNodes": 1485
   },
   "MIA": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 198,
+    "ground": 202,
     "gate": 129,
     "food": 125,
     "shop": 106,
     "restroom": 29,
-    "lounge": 15
+    "lounge": 18
    },
    "overture": true,
-   "walkNodes": 5056
+   "walkNodes": 5058
   },
   "MKE": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 44,
+    "ground": 48,
     "gate": 48,
     "restroom": 11,
     "landmark": 17,
@@ -662,15 +663,15 @@
     "lounge": 2
    },
    "overture": true,
-   "walkNodes": 3226
+   "walkNodes": 3209
   },
   "MSP": {
-   "generated": "2026-11-09T08:40:55.340Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 97,
+    "ground": 98,
     "gate": 121,
     "restroom": 37,
-    "food": 126,
+    "food": 128,
     "shop": 70,
     "landmark": 1,
     "lounge": 8
@@ -679,22 +680,22 @@
    "walkNodes": 4700
   },
   "MSY": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 39,
+    "ground": 41,
     "gate": 35,
     "restroom": 20,
     "food": 36,
     "shop": 20,
-    "lounge": 4
+    "lounge": 3
    },
    "overture": true,
    "walkNodes": 572
   },
   "MTJ": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 16,
+    "ground": 18,
     "food": 4,
     "shop": 2,
     "gate": 7,
@@ -704,18 +705,18 @@
    "walkNodes": 195
   },
   "MYR": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 13,
     "ground": 18,
     "shop": 3,
-    "food": 13
+    "food": 12
    },
    "overture": true,
-   "walkNodes": 2046
+   "walkNodes": 2199
   },
   "OAK": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "landmark": 2,
     "gate": 29,
@@ -723,58 +724,57 @@
     "shop": 13,
     "lounge": 2,
     "restroom": 11,
-    "ground": 73
+    "ground": 75
    },
    "overture": true,
    "walkNodes": 5570
   },
   "OGG": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 35,
     "food": 10,
     "restroom": 8,
     "gate": 16,
-    "shop": 2,
+    "shop": 3,
     "lounge": 1
    },
    "overture": true,
    "walkNodes": 174
   },
   "OKC": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 21,
     "restroom": 4,
     "food": 13,
     "shop": 20,
-    "ground": 25,
+    "ground": 28,
     "lounge": 2
    },
    "overture": true,
    "walkNodes": 794
   },
   "OMA": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 21,
     "food": 14,
     "shop": 7,
     "ground": 33,
-    "restroom": 1,
-    "lounge": 1
+    "restroom": 1
    },
    "overture": true,
    "walkNodes": 280
   },
   "ONT": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 37,
+    "ground": 42,
     "food": 22,
     "gate": 27,
     "restroom": 13,
-    "shop": 11,
+    "shop": 12,
     "landmark": 2,
     "lounge": 4
    },
@@ -782,9 +782,9 @@
    "walkNodes": 768
   },
   "ORF": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 35,
+    "ground": 33,
     "landmark": 2,
     "restroom": 5,
     "gate": 27,
@@ -796,26 +796,26 @@
    "walkNodes": 1894
   },
   "PDX": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 53,
-    "food": 62,
-    "restroom": 19,
-    "shop": 46,
+    "food": 64,
+    "restroom": 18,
+    "shop": 45,
     "lounge": 7,
-    "ground": 54,
+    "ground": 56,
     "landmark": 2
    },
    "overture": true,
-   "walkNodes": 1888
+   "walkNodes": 1878
   },
   "PHL": {
-   "generated": "2026-11-09T08:40:55.340Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 68,
     "gate": 127,
     "restroom": 22,
-    "food": 113,
+    "food": 116,
     "shop": 67,
     "lounge": 10
    },
@@ -823,20 +823,20 @@
    "walkNodes": 2170
   },
   "PIT": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 55,
-    "food": 36,
+    "food": 37,
     "shop": 34,
     "restroom": 8,
-    "ground": 41,
+    "ground": 43,
     "lounge": 4
    },
    "overture": true,
    "walkNodes": 1811
   },
   "PNS": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 10,
     "restroom": 2,
@@ -849,12 +849,12 @@
    "walkNodes": 2723
   },
   "PSP": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 16,
     "shop": 7,
-    "food": 13,
-    "ground": 16,
+    "food": 12,
+    "ground": 17,
     "restroom": 1,
     "lounge": 1
    },
@@ -862,12 +862,12 @@
    "walkNodes": 3847
   },
   "PVD": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 34,
+    "ground": 35,
     "gate": 24,
     "food": 20,
-    "shop": 15,
+    "shop": 18,
     "restroom": 3,
     "lounge": 2
    },
@@ -875,37 +875,37 @@
    "walkNodes": 944
   },
   "PWM": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "food": 6,
     "gate": 11,
     "shop": 4,
     "restroom": 4,
-    "ground": 32
+    "ground": 34
    },
    "overture": true,
    "walkNodes": 1194
   },
   "RIC": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 25,
+    "ground": 26,
     "shop": 4,
     "restroom": 12,
     "gate": 28,
-    "food": 8,
+    "food": 9,
     "lounge": 1
    },
    "overture": true,
    "walkNodes": 550
   },
   "RNO": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 45,
+    "ground": 44,
     "gate": 23,
     "landmark": 1,
-    "shop": 8,
+    "shop": 10,
     "food": 14,
     "restroom": 4,
     "lounge": 2
@@ -914,7 +914,7 @@
    "walkNodes": 2945
   },
   "ROC": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 21,
     "shop": 7,
@@ -925,9 +925,9 @@
    "walkNodes": 798
   },
   "RSW": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 38,
+    "ground": 37,
     "gate": 28,
     "shop": 30,
     "restroom": 13,
@@ -935,36 +935,36 @@
     "landmark": 3
    },
    "overture": true,
-   "walkNodes": 1066
+   "walkNodes": 1075
   },
   "SAN": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 54,
     "restroom": 22,
-    "food": 64,
-    "shop": 55,
+    "food": 66,
+    "shop": 57,
     "ground": 254,
     "lounge": 7
    },
    "overture": true,
-   "walkNodes": 2527
+   "walkNodes": 2525
   },
   "SAV": {
-   "generated": "2026-11-09T08:40:55.340Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "food": 20,
     "gate": 15,
     "restroom": 6,
     "shop": 9,
-    "ground": 20,
-    "lounge": 2
+    "ground": 22,
+    "lounge": 1
    },
    "overture": true,
    "walkNodes": 269
   },
   "SBA": {
-   "generated": "2026-11-09T08:40:55.340Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 31,
     "restroom": 6,
@@ -974,69 +974,69 @@
     "landmark": 2
    },
    "overture": true,
-   "walkNodes": 2989
+   "walkNodes": 2884
   },
   "SDF": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 23,
     "shop": 42,
     "food": 18,
     "restroom": 12,
     "landmark": 31,
-    "ground": 70,
+    "ground": 71,
     "lounge": 2
    },
    "overture": true,
    "walkNodes": 210
   },
   "SEA": {
-   "generated": "2026-11-09T08:40:55.340Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "food": 110,
+    "food": 114,
     "shop": 71,
-    "ground": 86,
+    "ground": 89,
     "gate": 103,
     "restroom": 52,
-    "lounge": 11
+    "lounge": 12
    },
    "overture": true,
-   "walkNodes": 2607
+   "walkNodes": 2608
   },
   "SFO": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 120,
+    "ground": 125,
     "gate": 119,
     "restroom": 100,
-    "shop": 109,
+    "shop": 110,
     "food": 106,
     "landmark": 16,
-    "lounge": 28
+    "lounge": 29
    },
    "overture": true,
    "walkNodes": 3122
   },
   "SJC": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 119,
+    "ground": 122,
     "gate": 37,
-    "food": 36,
-    "shop": 26,
+    "food": 35,
+    "shop": 27,
     "restroom": 25,
     "lounge": 5,
     "landmark": 7
    },
    "overture": true,
-   "walkNodes": 5093
+   "walkNodes": 5120
   },
   "SJU": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 51,
     "shop": 33,
-    "food": 31,
+    "food": 32,
     "gate": 35,
     "lounge": 8,
     "restroom": 7
@@ -1045,20 +1045,20 @@
    "walkNodes": 493
   },
   "SLC": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "food": 63,
+    "food": 65,
     "restroom": 29,
     "gate": 87,
-    "shop": 53,
-    "ground": 46,
+    "shop": 54,
+    "ground": 49,
     "lounge": 4
    },
    "overture": true,
    "walkNodes": 989
   },
   "SMF": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 31,
     "gate": 34,
@@ -1069,13 +1069,13 @@
     "lounge": 2
    },
    "overture": true,
-   "walkNodes": 1282
+   "walkNodes": 1252
   },
   "SRQ": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 18,
-    "food": 13,
+    "food": 12,
     "ground": 28,
     "restroom": 6,
     "shop": 3,
@@ -1085,20 +1085,20 @@
    "walkNodes": 1567
   },
   "STL": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 48,
     "restroom": 18,
     "gate": 54,
-    "food": 53,
-    "shop": 38,
+    "food": 55,
+    "shop": 36,
     "lounge": 5
    },
    "overture": true,
    "walkNodes": 5343
   },
   "STS": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "food": 7,
     "restroom": 11,
@@ -1108,10 +1108,10 @@
     "shop": 2
    },
    "overture": true,
-   "walkNodes": 717
+   "walkNodes": 755
   },
   "STT": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 15,
     "food": 6
@@ -1120,127 +1120,127 @@
    "walkNodes": 142
   },
   "TPA": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 126,
-    "food": 50,
+    "ground": 130,
+    "food": 52,
     "gate": 60,
-    "lounge": 9,
-    "restroom": 5,
-    "shop": 28,
+    "lounge": 8,
+    "restroom": 6,
+    "shop": 30,
     "landmark": 1
    },
    "overture": true,
    "walkNodes": 3170
   },
   "TUS": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 21,
-    "food": 15,
-    "ground": 32,
+    "food": 16,
+    "ground": 33,
     "shop": 5,
     "restroom": 8,
     "landmark": 1,
     "lounge": 2
    },
    "overture": true,
-   "walkNodes": 2545
+   "walkNodes": 2547
   },
   "TYS": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "food": 7,
     "shop": 2,
     "restroom": 4,
     "gate": 12,
-    "ground": 20,
+    "ground": 19,
     "lounge": 1
    },
    "overture": true,
    "walkNodes": 178
   },
   "VPS": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 14,
     "ground": 9,
-    "food": 2,
-    "lounge": 1
+    "lounge": 1,
+    "food": 2
    },
    "overture": true,
    "walkNodes": 114
   },
   "DFW": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 134,
+    "ground": 135,
     "gate": 168,
-    "food": 219,
-    "shop": 112,
+    "food": 222,
+    "shop": 113,
     "landmark": 7,
     "restroom": 71,
-    "lounge": 30
+    "lounge": 29
    },
    "overture": true,
-   "walkNodes": 5437
+   "walkNodes": 5441
   },
   "EWR": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 97,
+    "ground": 99,
     "gate": 101,
-    "shop": 84,
-    "food": 151,
+    "shop": 87,
+    "food": 153,
     "restroom": 15,
     "landmark": 1,
-    "lounge": 15
+    "lounge": 16
    },
    "overture": true,
-   "walkNodes": 1601
+   "walkNodes": 1606
   },
   "IAD": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 86,
-    "gate": 131,
-    "food": 99,
-    "shop": 67,
-    "restroom": 30,
-    "lounge": 27
+    "ground": 87,
+    "food": 117,
+    "shop": 73,
+    "gate": 146,
+    "restroom": 31,
+    "lounge": 23
    },
    "overture": true,
    "walkNodes": 8328
   },
   "JFK": {
-   "generated": "2026-11-09T08:40:55.340Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 119,
+    "ground": 121,
     "gate": 136,
-    "food": 167,
-    "shop": 156,
+    "food": 165,
+    "shop": 160,
     "restroom": 37,
-    "lounge": 37
+    "lounge": 40
    },
    "overture": true,
-   "walkNodes": 6692
+   "walkNodes": 6572
   },
   "ORD": {
-   "generated": "2026-11-09T08:40:55.340Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 168,
+    "ground": 167,
     "gate": 215,
     "restroom": 111,
-    "shop": 154,
-    "food": 162,
-    "lounge": 25,
+    "shop": 156,
+    "food": 164,
+    "lounge": 28,
     "landmark": 37
    },
    "overture": true,
    "walkNodes": 7185
   },
   "NAS": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 13,
     "gate": 17,
@@ -1253,7 +1253,7 @@
    "walkNodes": 129
   },
   "BZE": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "shop": 13,
     "food": 11,
@@ -1266,7 +1266,7 @@
    "walkNodes": 68
   },
   "GCM": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 31,
     "shop": 7,
@@ -1278,9 +1278,9 @@
    "walkNodes": 0
   },
   "LIR": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 24,
+    "ground": 23,
     "food": 5,
     "gate": 4,
     "restroom": 1,
@@ -1290,7 +1290,7 @@
    "walkNodes": 25
   },
   "HAV": {
-   "generated": "2026-11-09T08:40:55.340Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 31,
     "gate": 12,
@@ -1300,13 +1300,13 @@
     "lounge": 1
    },
    "overture": true,
-   "walkNodes": 80
+   "walkNodes": 115
   },
   "MBJ": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "food": 10,
-    "ground": 20,
+    "food": 11,
+    "ground": 22,
     "shop": 6,
     "restroom": 3,
     "gate": 7,
@@ -1316,47 +1316,47 @@
    "walkNodes": 235
   },
   "CUN": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "food": 47,
-    "shop": 42,
+    "shop": 43,
     "restroom": 3,
     "gate": 62,
-    "ground": 79,
-    "lounge": 10
+    "ground": 78,
+    "lounge": 12
    },
    "overture": true,
    "walkNodes": 259
   },
   "PVR": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 36,
-    "food": 18,
+    "ground": 35,
+    "food": 20,
     "gate": 20,
     "shop": 10,
-    "lounge": 4
+    "lounge": 3
    },
    "overture": true,
    "walkNodes": 1074
   },
   "SJD": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 22,
+    "ground": 24,
     "restroom": 6,
     "food": 21,
     "shop": 24,
-    "lounge": 4,
+    "lounge": 3,
     "gate": 12
    },
    "overture": true,
    "walkNodes": 25
   },
   "PLS": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 10,
+    "ground": 11,
     "food": 2,
     "lounge": 1
    },
@@ -1364,39 +1364,39 @@
    "walkNodes": 0
   },
   "CDG": {
-   "generated": "2026-11-09T08:40:55.340Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 146,
+    "ground": 147,
     "gate": 245,
-    "shop": 234,
-    "food": 142,
+    "shop": 235,
+    "food": 143,
     "restroom": 65,
-    "lounge": 27
+    "lounge": 29
    },
    "overture": true,
-   "walkNodes": 7399
+   "walkNodes": 7439
   },
   "FRA": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 164,
-    "gate": 121,
+    "ground": 162,
+    "gate": 122,
     "restroom": 96,
-    "shop": 211,
-    "food": 153,
+    "shop": 218,
+    "food": 152,
     "lounge": 35,
     "landmark": 1
    },
    "overture": true,
-   "walkNodes": 4577
+   "walkNodes": 4586
   },
   "FCO": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 129,
     "gate": 65,
-    "food": 89,
-    "shop": 172,
+    "food": 86,
+    "shop": 173,
     "restroom": 21,
     "lounge": 18
    },
@@ -1404,27 +1404,27 @@
    "walkNodes": 712
   },
   "LHR": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "food": 161,
+    "food": 163,
     "gate": 148,
     "landmark": 3,
-    "ground": 259,
+    "ground": 265,
     "restroom": 52,
-    "lounge": 81,
-    "shop": 331
+    "lounge": 84,
+    "shop": 334
    },
    "overture": true,
-   "walkNodes": 6373
+   "walkNodes": 6390
   },
   "DUB": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 76,
+    "ground": 75,
     "restroom": 30,
     "gate": 86,
-    "food": 72,
-    "shop": 57,
+    "food": 73,
+    "shop": 55,
     "landmark": 1,
     "lounge": 10
    },
@@ -1432,53 +1432,53 @@
    "walkNodes": 915
   },
   "MXP": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 108,
+    "ground": 110,
     "gate": 69,
     "restroom": 16,
-    "shop": 97,
-    "food": 57,
-    "lounge": 14,
+    "shop": 101,
+    "food": 58,
+    "lounge": 12,
     "landmark": 1
    },
    "overture": true,
    "walkNodes": 934
   },
   "LIN": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 94,
-    "food": 24,
+    "ground": 92,
+    "food": 23,
     "shop": 26,
     "restroom": 1,
     "gate": 18,
     "lounge": 6
    },
    "overture": true,
-   "walkNodes": 4301
+   "walkNodes": 4315
   },
   "EDI": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 97,
-    "food": 33,
+    "ground": 100,
+    "food": 34,
     "gate": 28,
     "restroom": 10,
     "shop": 45,
-    "lounge": 10,
+    "lounge": 12,
     "landmark": 1
    },
    "overture": true,
    "walkNodes": 1875
   },
   "BCN": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 125,
-    "ground": 111,
-    "food": 101,
-    "shop": 101,
+    "ground": 109,
+    "food": 103,
+    "shop": 106,
     "restroom": 35,
     "landmark": 3,
     "lounge": 9
@@ -1487,12 +1487,12 @@
    "walkNodes": 4920
   },
   "ANC": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 35,
     "gate": 36,
-    "food": 26,
-    "shop": 22,
+    "food": 27,
+    "shop": 21,
     "restroom": 6,
     "lounge": 3
    },
@@ -1500,35 +1500,37 @@
    "walkNodes": 3542
   },
   "BDL": {
-   "generated": "2026-11-09T08:40:55.340Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 47,
-    "food": 12,
-    "lounge": 1,
-    "shop": 1
+    "ground": 48,
+    "gate": 22,
+    "food": 14,
+    "restroom": 2,
+    "shop": 2,
+    "lounge": 1
    },
    "overture": true,
-   "walkNodes": 1007
+   "walkNodes": 1092
   },
   "BUR": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 46,
-    "food": 26,
-    "lounge": 2,
+    "ground": 47,
+    "food": 27,
+    "lounge": 1,
     "gate": 14,
-    "shop": 19
+    "shop": 18
    },
    "overture": true,
    "walkNodes": 1253
   },
   "DSM": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 26,
     "restroom": 4,
-    "shop": 4,
-    "food": 10,
+    "shop": 5,
+    "food": 9,
     "ground": 24,
     "lounge": 1
    },
@@ -1536,7 +1538,7 @@
    "walkNodes": 699
   },
   "ITO": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 27,
     "gate": 7,
@@ -1548,65 +1550,65 @@
    "walkNodes": 263
   },
   "LIH": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 23,
     "gate": 8,
+    "restroom": 4,
     "landmark": 1,
-    "food": 9,
-    "restroom": 2,
-    "shop": 5,
+    "food": 8,
+    "shop": 6,
     "lounge": 1
    },
    "overture": true,
-   "walkNodes": 97
+   "walkNodes": 652
   },
   "MDW": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 43,
-    "food": 47,
+    "food": 48,
     "shop": 31,
     "restroom": 24,
     "ground": 54,
-    "lounge": 4
+    "lounge": 3
    },
    "overture": true,
    "walkNodes": 4789
   },
   "PHX": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 131,
+    "ground": 134,
     "gate": 111,
-    "food": 107,
-    "restroom": 19,
-    "shop": 57,
-    "lounge": 13
+    "food": 111,
+    "restroom": 20,
+    "shop": 59,
+    "lounge": 12
    },
    "overture": true,
-   "walkNodes": 4083
+   "walkNodes": 4084
   },
   "RDU": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 45,
     "restroom": 16,
     "shop": 24,
-    "food": 28,
-    "ground": 29,
+    "food": 29,
+    "ground": 30,
     "lounge": 2
    },
    "overture": true,
    "walkNodes": 1624
   },
   "SAT": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 71,
+    "ground": 72,
     "gate": 28,
     "restroom": 12,
-    "shop": 18,
+    "shop": 20,
     "food": 38,
     "lounge": 2
    },
@@ -1614,47 +1616,47 @@
    "walkNodes": 4513
   },
   "TUL": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 22,
     "restroom": 6,
     "shop": 9,
-    "food": 16,
+    "food": 17,
     "lounge": 1,
-    "ground": 42
+    "ground": 43
    },
    "overture": true,
    "walkNodes": 835
   },
   "IAH": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 82,
+    "ground": 88,
     "gate": 169,
-    "food": 177,
-    "shop": 133,
+    "food": 180,
+    "shop": 131,
     "restroom": 41,
-    "lounge": 28
+    "lounge": 29
    },
    "overture": true,
-   "walkNodes": 1433
+   "walkNodes": 1477
   },
   "AUA": {
-   "generated": "2026-11-09T08:40:55.340Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 64,
+    "ground": 66,
     "gate": 8,
     "food": 14,
-    "lounge": 3,
-    "shop": 5
+    "shop": 6,
+    "lounge": 2
    },
    "overture": true,
    "walkNodes": 239
   },
   "SJO": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 117,
+    "ground": 118,
     "gate": 19,
     "shop": 12,
     "restroom": 3,
@@ -1665,19 +1667,19 @@
    "walkNodes": 145
   },
   "PUJ": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 28,
-    "shop": 7,
-    "food": 19,
-    "ground": 18,
-    "lounge": 3
+    "shop": 8,
+    "food": 23,
+    "ground": 20,
+    "lounge": 4
    },
    "overture": true,
    "walkNodes": 22
   },
   "SXM": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "ground": 35,
     "gate": 4,
@@ -1690,102 +1692,84 @@
    "walkNodes": 208
   },
   "AMS": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 225,
+    "ground": 224,
     "gate": 140,
-    "shop": 154,
-    "food": 140,
+    "shop": 156,
+    "food": 141,
     "restroom": 39,
     "lounge": 21
    },
    "overture": true,
-   "walkNodes": 13303
+   "walkNodes": 13326
   },
   "BER": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 83,
+    "ground": 86,
     "gate": 44,
-    "shop": 39,
+    "shop": 38,
     "lounge": 8,
     "restroom": 11,
-    "food": 45
+    "food": 43
    },
    "overture": true,
-   "walkNodes": 4100
+   "walkNodes": 4101
   },
   "MUC": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
-    "ground": 107,
+    "ground": 105,
     "gate": 165,
     "restroom": 44,
     "shop": 94,
-    "food": 99,
+    "food": 98,
     "lounge": 23
    },
    "overture": true,
    "walkNodes": 1778
   },
   "CRP": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 5,
     "ground": 11,
-    "food": 1
+    "food": 2
    },
    "overture": true,
    "walkNodes": 0
   },
   "JAX": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 20,
     "restroom": 15,
-    "food": 19,
+    "food": 20,
     "shop": 13,
-    "ground": 42,
-    "lounge": 2
+    "ground": 43,
+    "lounge": 3
    },
    "overture": true,
    "walkNodes": 975
   },
   "SNA": {
-   "generated": "2026-11-16T17:09:52.792Z",
+   "generated": "2026-11-30T20:20:56.803Z",
    "counts": {
     "gate": 22,
     "restroom": 8,
     "food": 46,
     "shop": 37,
-    "ground": 140,
-    "lounge": 9
+    "ground": 145,
+    "lounge": 8
    },
    "overture": true,
    "walkNodes": 2654
   }
  },
- "generated": "2026-11-16T17:09:52.792Z",
- "overtureRelease": "2026-10-21.0",
+ "generated": "2026-11-30T20:20:56.803Z",
+ "overtureRelease": "2026-11-18.0",
  "failed": [
-  "BDL",
-  "BUF",
-  "COS",
-  "ELP",
-  "ICT",
-  "LBB",
-  "LGB",
-  "MAF",
-  "MSP",
-  "PBI",
-  "PHL",
-  "SAV",
-  "SBA",
-  "SEA",
-  "JFK",
-  "ORD",
-  "AUA",
-  "HAV",
-  "CDG"
+  "PBI"
  ]
 }
